@@ -29,6 +29,8 @@ I study Computer Engineering and Computer Science at USC, and I work across the 
 
 🧬 **[MoA Prediction](https://github.com/wuisabel-gif/biological-response-modeling)**. A multi-label ML pipeline for predicting how compounds act on cells from 872 gene and cell features, built with NumPy, pandas, scikit-learn, and PyTorch. Finished in the top 3% of the Kaggle leaderboard.
 
+🌾 **[Kaggriculture](https://www.kaggle.com/competitions/kaggriculture)** · 🥈 Kaggle silver medal. Two players farm the same season and race to end with the most money in the bank. Our team built an agent that plans planting, watering, livestock, and market sales across a 720-turn season, and placed 413th out of 10,148 teams.
+
 ⚡ **FlashICP** (above) for CUDA, and my **[ONNX Runtime](https://github.com/microsoft/onnxruntime/pull/29840)** contribution (below) for GPU inference.
 
 ## 🛠️ Developer Tools
@@ -45,7 +47,7 @@ I'm passionate about games, and most of mine run in the browser. The 3D ones can
 
 🟨 **[Backrooms Level 0](https://github.com/wuisabel-gif/backroom_level_0)**. Level 0 rebuilt in Three.js, with no game engine. The rooms stream in forever, something starts hunting you after about 15 seconds, and the only way out is answering lore questions at the M.E.G. terminals. Sometimes you meet another wanderer. It might be a survivor who helps you, or a Skin-Stealer wearing somebody's face. You have to guess. [📺 Gameplay video](https://www.youtube.com/watch?v=mtCEmOLThiI&t=34s)
 
-🎓 **[University of Spoiled Children](https://github.com/wuisabel-gif/university-of-spoiled-children)**. A walkable, Roblox-style USC campus that teaches Cal Newport's *How to Win at College*. Walk up to a signboard to learn a strategy, collect all 16, and you graduate. The whole world is one HTML file, and it works in VR too. [▶ Play](https://wuisabel-gif.github.io/cube/) · [📺 Devlog](https://www.youtube.com/watch?v=m8fQC5L1Y3s)
+🎓 **[University of Spoiled Children](https://github.com/wuisabel-gif/university-of-spoiled-children)**. A walkable, Roblox-style USC campus that teaches Cal Newport's *How to Win at College*. Walk up to a signboard to learn a strategy, collect all 16, and you graduate. The whole world is one HTML file, and it works in VR too. [▶ Play](https://wuisabel-gif.github.io/university-of-spoiled-children/) · [📺 Devlog](https://www.youtube.com/watch?v=m8fQC5L1Y3s)
 
 🏨 **[The Atrium](https://github.com/wuisabel-gif/the-atrium)**. A first-person haunted hotel you explore by lantern light: an Art Deco corridor lined with twelve guest portraits, each with its own unsettling story, and paintings you can step through into the rooms behind them. It doubles as my AI-assisted 3D asset pipeline: the furniture is generated with [Modly](https://github.com/lightningpixel/modly), the UI with a ChatGPT image model, and the lantern, flickering lights, blackouts, and ambient sound are all generated in the browser with no audio files. [▶ Play](https://wuisabel-gif.github.io/the-atrium/) (works on touch too)
 
