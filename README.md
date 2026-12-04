@@ -57,6 +57,8 @@ I study Computer Engineering and Computer Science at USC, and I work from the ci
 
 🚀 **[USC Rocket Propulsion Lab](https://www.uscrpl.com/).** Embedded data-acquisition pipelines, sensor drivers, and high-speed telemetry for rocket avionics on STM32 and Mbed OS.
 
+<p><img src="assets/rpl-daybreak.webp" height="320" alt="The Daybreak rocket standing in front of a horse statue on campus"><br><sub>Daybreak. Photo: Leo Li</sub></p>
+
 📡 **[WireDAQ](https://github.com/wuisabel-gif/WireDAQ)**. You shouldn't need the hardware to start. WireDAQ simulates a data-acquisition system end to end so the software and firmware grow against one shared packet contract instead of colliding at bring-up. Python core, C/C++ firmware codec, experimental Rust backend with Lua scenarios, plus **[WireDAQ Health](https://github.com/wuisabel-gif/Wiredaq-health)**, a small Nim CLI for checking live or captured telemetry. [Live demo](https://wuisabel-gif.github.io/WireDAQ/) · `pip install wiredaq`
 
 🛫 **[preflight](https://github.com/wuisabel-gif/preflight)**. Pre-flight qualification for avionics sensors, built to catch health checks that die on the first bad reading.
