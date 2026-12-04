@@ -49,6 +49,8 @@ I study Computer Engineering and Computer Science at USC, and I work from the ci
 - **[FlashICP](https://github.com/wuisabel-gif/FlashICP)**: CUDA-accelerated point-cloud registration in C++17, heading toward LiDAR odometry on Jetson hardware
 - **[ThrusterHelper.jl](https://github.com/wuisabel-gif/ThrusterHelper.jl)**: Julia toolkit for thruster allocation and stress-testing a vehicle's design before it touches water
 
+<p><img src="assets/barracuda-cad.jpg" height="150" alt="CAD model of the Barracuda AUV"> <img src="assets/barracuda-sim.jpg" height="150" alt="Barracuda in simulation next to the point cloud its estimator sees"> <img src="assets/barracuda-pool.webp" height="150" alt="Barracuda in the pool"></p>
+
 🔬 **Research.** [**CURVE**](https://viterbiundergrad.usc.edu/research/curve/) researcher in RoboLAND at USC, working on how legged robots can feel the ground they walk on.
 
 ## ⚡ Embedded & Systems
