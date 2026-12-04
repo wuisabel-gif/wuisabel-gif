@@ -2,11 +2,45 @@
 
 Most of what I build starts as a problem in my own life. The fix is usually more interesting than the problem, so I keep going until it's a tool other people can use too.
 
-I study Computer Engineering and Computer Science at USC, and I work across the whole stack: robots and embedded firmware at the bottom, GPU and ML infrastructure in the middle, developer tools and games at the top.
+I study Computer Engineering and Computer Science at USC, and I work from the circuit board up: PCBs, FPGAs, and microcontroller firmware at the bottom, robots and GPU/ML infrastructure in the middle, developer tools and games at the top.
 
-**Jump to:** [Robotics](#-robotics--autonomy) · [Embedded](#-embedded--systems) · [GPU & ML](#-gpu-ml--inference) · [Dev Tools](#%EF%B8%8F-developer-tools) · [Games](#-games) · [Upstream](#-upstream)
+**On the bench:** KiCad · LTspice · Verilog/SystemVerilog · Vivado · STM32 · ESP32 · Arduino/AVR · Particle Photon 2 · Mbed OS · Jetson · oscilloscope debugging · SMD soldering
+
+**Jump to:** [Hardware](#-hardware--microcontrollers) · [FPGA](#-fpga--digital-design) · [Robotics](#-robotics--autonomy) · [Embedded](#-embedded--systems) · [GPU & ML](#-gpu-ml--inference) · [Dev Tools](#%EF%B8%8F-developer-tools) · [Games](#-games) · [Upstream](#-upstream) · [Teaching](#-teaching)
 
 ---
+
+## 🔩 Hardware & Microcontrollers
+
+🎸 **[The Corrupted Chord](https://github.com/wuisabel-gif/corrupted-chord-guitar)**. An electric guitar built from a plank and a box, with a PCB I designed that deletes exactly one note. An active twin-T notch filter at 196 Hz (Q ≈ 36) on a 2-layer KiCad board: LM324 op-amp, TC7660 charge pump for the −9 V rail, and 25-turn trimmers for tuning. Derived by hand, simulated in LTspice, breadboarded, hot-plate reflowed, then debugged on the scope. [Project site](https://wuisabel-gif.github.io/corrupted-chord-guitar/)
+
+<p><img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/pcb-front.jpg" height="220" alt="The assembled notch-filter PCB"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/guitar-hero.jpg" height="220" alt="The finished guitar"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/playing.gif" height="220" alt="Playing the guitar"></p>
+
+🔬 **[Transistor Lab](https://github.com/wuisabel-gif/transistor_lab)**. An ESP32 bench station that identifies any TO-92 transistor: type, pinout, gain, and leakage, with five bench modes including a curve tracer.
+
+🎻 **[Cello Analyzer](https://github.com/wuisabel-gif/Cello-Analyzer)**. A Photon 2 system that watches both the player and the instrument: a PDM microphone for playing dynamics and waveforms, a DHT20 for temperature and humidity, a MicroOLED display, and cloud logging.
+
+🧭 **[SoundHunter](https://github.com/wuisabel-gif/SoundHunter)**. An ESP32 acoustic compass that points you toward a beeping AirTag, phone, or alarm.
+
+📻 **[PixelLink](https://github.com/wuisabel-gif/PixelLink)**. Radio telemetry with an ESP32 and a CC1101 transceiver, plus a local Python dashboard.
+
+🪴 **[Plant Saver](https://github.com/wuisabel-gif/plant_saver)**. Characterizes a capacitive soil-moisture sensor, then drives an automated watering and misting system on Arduino and ESP32.
+
+🪑 **[PosturePilot](https://github.com/wuisabel-gif/PosturePilot)**. An Arduino posture monitor: ultrasonic distance sensing, per-person calibration, and voice feedback when you slouch.
+
+🔔 **[AI Desk Buddy](https://github.com/wuisabel-gif/AI_Desk_Buddy)**. An ESP32 desk notifier that filters Discord mentions and plays sorted audio alerts through a DFPlayer Mini.
+
+**Drivers and tools:**
+- **[MQ135 Air Quality Driver](https://github.com/wuisabel-gif/MQ135-Air-Quality-Driver)** and **[Soil Moisture Sensor](https://github.com/wuisabel-gif/soil-moisture-sensor)**: C++ sensor drivers for Particle and Arduino
+- **[GeminiWebhook](https://github.com/wuisabel-gif/GeminiWebhook)**: a Particle library for calling an AI model from a microcontroller, with a rate limit, reply timeout, and error reporting
+- **[AVRInsight](https://github.com/wuisabel-gif/AVRInsight)**: an interactive tool for exploring and debugging the ATmega328P on an Arduino UNO R3
+- **[jetson_doctor](https://github.com/wuisabel-gif/jetson_doctor)**: a C++17 hardware diagnostic monitor for NVIDIA Jetson boards
+
+## 🧮 FPGA & Digital Design
+
+🥁 **Beat Lanes** (EE 354L final project, with Jack Mitchell). A three-lane rhythm game in Verilog on the Nexys A7-100T: a beat sequencer drives both the audio tone generator and the falling notes on VGA, with Perfect/Good/Miss hit detection, score, combo, and health in a one-hot state machine, plus a self-checking testbench. Course repo, private.
+
+📟 **WireDAQ FPGA front-end.** The hardware end of WireDAQ (below) in SystemVerilog on an Artix-7: a deterministic 1 kHz sampler that timestamps, buffers 16-sample blocks, adds a CRC-16, and sends WireDAQ frames over UART. Golden-vector testbenches run in CI. Private while it grows.
 
 ## 🤖 Robotics & Autonomy
 
@@ -22,6 +56,8 @@ I study Computer Engineering and Computer Science at USC, and I work across the 
 🚀 **[USC Rocket Propulsion Lab](https://www.uscrpl.com/).** Embedded data-acquisition pipelines, sensor drivers, and high-speed telemetry for rocket avionics on STM32 and Mbed OS.
 
 📡 **[WireDAQ](https://github.com/wuisabel-gif/WireDAQ)**. You shouldn't need the hardware to start. WireDAQ simulates a data-acquisition system end to end so the software and firmware grow against one shared packet contract instead of colliding at bring-up. Python core, C/C++ firmware codec, experimental Rust backend with Lua scenarios, plus **[WireDAQ Health](https://github.com/wuisabel-gif/Wiredaq-health)**, a small Nim CLI for checking live or captured telemetry. [Live demo](https://wuisabel-gif.github.io/WireDAQ/) · `pip install wiredaq`
+
+🛫 **[preflight](https://github.com/wuisabel-gif/preflight)**. Pre-flight qualification for avionics sensors, built to catch health checks that die on the first bad reading.
 
 ## 🧠 GPU, ML & Inference
 
@@ -73,7 +109,7 @@ I contribute to the tools I use.
 
 ## 🔌 Teaching
 
-I am the learning assistant for USC's [**TAC 348: Making Smart Devices**](https://reparke.github.io/TAC348-Making-Smart-Devices/), helping students through embedded hardware, sensors, circuits, and connected-device projects.
+I am the learning assistant for USC's [**TAC 348: Making Smart Devices**](https://reparke.github.io/TAC348-Making-Smart-Devices/), helping students wire, program, and debug microcontroller projects: sensors, circuits, and connected devices on the Particle Photon 2.
 
 ## Let's build something
 
