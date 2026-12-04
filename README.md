@@ -16,6 +16,8 @@ I study Computer Engineering and Computer Science at USC, and I work from the ci
 
 <p><img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/pcb-front.jpg" height="220" alt="The assembled notch-filter PCB"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/guitar-hero.jpg" height="220" alt="The finished guitar"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/playing.gif" height="220" alt="Playing the guitar"></p>
 
+<p><img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/schematic.png" height="180" alt="Schematic of the notch filter"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/render-top.png" height="180" alt="3D render of the PCB"></p>
+
 🔬 **[Transistor Lab](https://github.com/wuisabel-gif/transistor_lab)**. An ESP32 bench station that identifies any TO-92 transistor: type, pinout, gain, and leakage, with five bench modes including a curve tracer.
 
 🎻 **[Cello Analyzer](https://github.com/wuisabel-gif/Cello-Analyzer)**. A Photon 2 system that watches both the player and the instrument: a PDM microphone for playing dynamics and waveforms, a DHT20 for temperature and humidity, a MicroOLED display, and cloud logging.
