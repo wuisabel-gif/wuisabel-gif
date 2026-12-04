@@ -59,11 +59,15 @@ I study Computer Engineering and Computer Science at USC, and I work from the ci
 
 ## ⚡ Embedded & Systems
 
-🚀 **[USC Rocket Propulsion Lab](https://www.uscrpl.com/).** Embedded data-acquisition pipelines, sensor drivers, and high-speed telemetry for rocket avionics on STM32 and Mbed OS. Projects I've worked on: **MicroDAQ**, an accelerometer driver, the New Hamsterdam health design, and a rangefinder.
+🚀 **[USC Rocket Propulsion Lab](https://www.uscrpl.com/).** Embedded data acquisition, sensor drivers, and high-speed telemetry for rocket avionics on STM32 and Mbed OS.
+- **MicroDAQ**: data-acquisition firmware that samples the sensors and streams the readings to the ground
+- **Accelerometer driver**: wrote the driver that brings the accelerometer up and reads it reliably
+- **New Hamsterdam health design**: sensor health detection, so a bad sensor is flagged before it is trusted
+- **Rangefinder**: firmware for the radio-frequency ranging unit
 
-<p><img src="assets/rpl-microdaq-terminal.jpg" height="200" alt="Terminal output from MicroDAQ decoding packets with CRC OK"> <img src="assets/rpl-daq-box.png" height="200" alt="DAQ electronics wired up inside an enclosure"> <img src="assets/rpl-handheld.png" height="200" alt="Handheld unit with an LCD and buttons"> <img src="assets/rpl-ground-station-meme.png" height="200" alt="Meme: ground station waiting for the TX FIFO to say done"><br><sub>MicroDAQ up and running, and the hardware around it.</sub></p>
+<p><img src="assets/rpl-microdaq-terminal.jpg" height="200" alt="Terminal output from MicroDAQ decoding packets with CRC OK"> <img src="assets/rpl-daq-box.png" height="200" alt="DAQ electronics wired up inside an enclosure"></p>
 
-<p><img src="assets/rpl-daybreak.webp" height="320" alt="The Daybreak rocket standing in front of a horse statue on campus"><br><sub>Daybreak. Photo: Leo Li</sub></p>
+<p><img src="assets/rpl-handheld.png" height="200" alt="Handheld unit with an LCD and buttons"> <img src="assets/rpl-ground-station-meme.png" height="200" alt="Meme: ground station waiting for the TX FIFO to say done"> <img src="assets/rpl-daybreak.webp" height="200" alt="The Daybreak rocket standing in front of a horse statue on campus"><br><sub>Daybreak photo: Leo Li</sub></p>
 
 📡 **[WireDAQ](https://github.com/wuisabel-gif/WireDAQ)**. You shouldn't need the hardware to start. WireDAQ simulates a data-acquisition system end to end so the software and firmware grow against one shared packet contract instead of colliding at bring-up. Python core, C/C++ firmware codec, experimental Rust backend with Lua scenarios, plus **[WireDAQ Health](https://github.com/wuisabel-gif/Wiredaq-health)**, a small Nim CLI for checking live or captured telemetry. [Live demo](https://wuisabel-gif.github.io/WireDAQ/) · `pip install wiredaq`
 
