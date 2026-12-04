@@ -55,7 +55,9 @@ I study Computer Engineering and Computer Science at USC, and I work from the ci
 
 ## ⚡ Embedded & Systems
 
-🚀 **[USC Rocket Propulsion Lab](https://www.uscrpl.com/).** Embedded data-acquisition pipelines, sensor drivers, and high-speed telemetry for rocket avionics on STM32 and Mbed OS.
+🚀 **[USC Rocket Propulsion Lab](https://www.uscrpl.com/).** Embedded data-acquisition pipelines, sensor drivers, and high-speed telemetry for rocket avionics on STM32 and Mbed OS. Projects I've worked on: **MicroDAQ**, an accelerometer driver, the New Hamsterdam health design, and a rangefinder.
+
+<p><img src="assets/rpl-microdaq-terminal.jpg" height="200" alt="Terminal output from MicroDAQ decoding packets with CRC OK"> <img src="assets/rpl-daq-box.png" height="200" alt="DAQ electronics wired up inside an enclosure"> <img src="assets/rpl-handheld.png" height="200" alt="Handheld unit with an LCD and buttons"> <img src="assets/rpl-ground-station-meme.png" height="200" alt="Meme: ground station waiting for the TX FIFO to say done"><br><sub>MicroDAQ up and running, and the hardware around it.</sub></p>
 
 <p><img src="assets/rpl-daybreak.webp" height="320" alt="The Daybreak rocket standing in front of a horse statue on campus"><br><sub>Daybreak. Photo: Leo Li</sub></p>
 
