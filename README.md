@@ -41,6 +41,8 @@ I study Computer Engineering and Computer Science at USC, and I work from the ci
 
 🥁 **Beat Lanes** (EE 354L final project, with Jack Mitchell). A three-lane rhythm game in Verilog on the Nexys A7-100T: a beat sequencer drives both the audio tone generator and the falling notes on VGA, with Perfect/Good/Miss hit detection, score, combo, and health in a one-hot state machine, plus a self-checking testbench. Course repo, private.
 
+<p><img src="assets/beat-lanes.gif" height="230" alt="Beat Lanes running on the Nexys A7: notes falling down three lanes on a VGA monitor"></p>
+
 📟 **WireDAQ FPGA front-end.** The hardware end of WireDAQ (below) in SystemVerilog on an Artix-7: a deterministic 1 kHz sampler that timestamps, buffers 16-sample blocks, adds a CRC-16, and sends WireDAQ frames over UART. Golden-vector testbenches run in CI. Private while it grows.
 
 ## 🤖 Robotics & Autonomy
