@@ -12,11 +12,9 @@ I study Computer Engineering and Computer Science at USC, and I work from the ci
 
 ## 🔩 Hardware & Microcontrollers
 
-🎸 **[The Corrupted Chord](https://github.com/wuisabel-gif/corrupted-chord-guitar)**. An electric guitar built from a plank and a box, with a PCB I designed that deletes exactly one note. An active twin-T notch filter at 196 Hz (Q ≈ 36) on a 2-layer KiCad board: LM324 op-amp, TC7660 charge pump for the −9 V rail, and 25-turn trimmers for tuning. Derived by hand, simulated in LTspice, breadboarded, hot-plate reflowed, then debugged on the scope. [Project site](https://wuisabel-gif.github.io/corrupted-chord-guitar/)
+🎸 **[The Corrupted Chord](https://github.com/wuisabel-gif/corrupted-chord-guitar)**. An electric guitar with a PCB I designed that deletes exactly one note: an active twin-T notch filter at 196 Hz, drawn in KiCad, simulated in LTspice, and soldered and tuned by hand. [Project site](https://wuisabel-gif.github.io/corrupted-chord-guitar/)
 
-<p><img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/pcb-front.jpg" height="220" alt="The assembled notch-filter PCB"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/guitar-hero.jpg" height="220" alt="The finished guitar"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/playing.gif" height="220" alt="Playing the guitar"></p>
-
-<p><img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/schematic.png" height="180" alt="Schematic of the notch filter"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/render-top.png" height="180" alt="3D render of the PCB"></p>
+<p><img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/pcb-front.jpg" height="200" alt="The assembled notch-filter PCB"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/guitar-hero.jpg" height="200" alt="The finished guitar"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/playing.gif" height="200" alt="Playing the guitar"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/render-top.png" height="200" alt="3D render of the PCB"></p>
 
 🔬 **[Transistor Lab](https://github.com/wuisabel-gif/transistor_lab)**. An ESP32 bench station that identifies any TO-92 transistor: type, pinout, gain, and leakage, with five bench modes including a curve tracer.
 
