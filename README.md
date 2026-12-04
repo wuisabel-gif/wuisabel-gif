@@ -6,7 +6,7 @@ I study Computer Engineering and Computer Science at USC, and I work from the ci
 
 **On the bench:** KiCad · LTspice · Verilog/SystemVerilog · Vivado · STM32 · ESP32 · Arduino/AVR · Particle Photon 2 · Mbed OS · Jetson · oscilloscope debugging · SMD soldering
 
-**Jump to:** [Hardware](#-hardware--microcontrollers) · [FPGA](#-fpga--digital-design) · [Robotics](#-robotics--autonomy) · [Embedded](#-embedded--systems) · [GPU & ML](#-gpu-ml--inference) · [Dev Tools](#%EF%B8%8F-developer-tools) · [Games](#-games) · [Upstream](#-upstream) · [Teaching](#-teaching)
+**Jump to:** [Hardware](#-hardware--microcontrollers) · [FPGA](#-fpga--digital-design) · [Robotics](#-robotics--autonomy) · [Embedded](#-embedded--systems) · [GPU & ML](#-gpu-ml--inference) · [Dev Tools](#%EF%B8%8F-developer-tools) · [Games](#-games) · [Teaching](#-teaching)
 
 ---
 
@@ -35,6 +35,7 @@ I study Computer Engineering and Computer Science at USC, and I work from the ci
 - **[GeminiWebhook](https://github.com/wuisabel-gif/GeminiWebhook)**: a Particle library for calling an AI model from a microcontroller, with a rate limit, reply timeout, and error reporting
 - **[AVRInsight](https://github.com/wuisabel-gif/AVRInsight)**: an interactive tool for exploring and debugging the ATmega328P on an Arduino UNO R3
 - **[jetson_doctor](https://github.com/wuisabel-gif/jetson_doctor)**: a C++17 hardware diagnostic monitor for NVIDIA Jetson boards
+- **[Modly](https://github.com/lightningpixel/modly/pull/195)** (upstream): added a headless deployment guide for the NVIDIA Jetson AGX Orin
 
 ## 🧮 FPGA & Digital Design
 
@@ -53,6 +54,9 @@ I study Computer Engineering and Computer Science at USC, and I work from the ci
 
 🔬 **Research.** [**CURVE**](https://viterbiundergrad.usc.edu/research/curve/) researcher in RoboLAND at USC, working on how legged robots can feel the ground they walk on.
 
+**Upstream contributions:**
+- **[Rerun](https://github.com/rerun-io/rerun/pull/12858)**: clearer errors for glTF/GLB models that need unsupported compression extensions
+
 ## ⚡ Embedded & Systems
 
 🚀 **[USC Rocket Propulsion Lab](https://www.uscrpl.com/).** Embedded data-acquisition pipelines, sensor drivers, and high-speed telemetry for rocket avionics on STM32 and Mbed OS. Projects I've worked on: **MicroDAQ**, an accelerometer driver, the New Hamsterdam health design, and a rangefinder.
@@ -65,6 +69,10 @@ I study Computer Engineering and Computer Science at USC, and I work from the ci
 
 🛫 **[preflight](https://github.com/wuisabel-gif/preflight)**. Pre-flight qualification for avionics sensors, built to catch health checks that die on the first bad reading.
 
+**Upstream contributions:**
+- **[Mbed CE](https://github.com/mbed-ce/mbed-os)**: bug fixes, hardware support, and security-library upgrades
+- **[RocketPy](https://github.com/RocketPy-Team/RocketPy)**: fixed a [delayed-thrust rail takeoff bug](https://github.com/RocketPy-Team/RocketPy/pull/1085) and [hardened the VTK animation tests](https://github.com/RocketPy-Team/RocketPy/pull/1084)
+
 ## 🧠 GPU, ML & Inference
 
 🔴 **[Morpheus](https://github.com/wuisabel-gif/Morpheus)**. Most LLM benchmarks report one average and call the service fast. Morpheus measures serving performance on vLLM as a distribution: it separates prefill from decode, finds the concurrency point where throughput stops improving, and flags p99 numbers that don't have enough samples behind them.
@@ -73,7 +81,10 @@ I study Computer Engineering and Computer Science at USC, and I work from the ci
 
 🌾 **[Kaggriculture](https://www.kaggle.com/competitions/kaggriculture)** · 🥈 Kaggle silver medal. Two players farm the same season and race to end with the most money in the bank. Our team built an agent that plans planting, watering, livestock, and market sales across a 720-turn season, and placed 413th out of 10,148 teams.
 
-⚡ **FlashICP** (above) for CUDA, and my **[ONNX Runtime](https://github.com/microsoft/onnxruntime/pull/29840)** contribution (below) for GPU inference.
+⚡ **FlashICP** (above) for CUDA point-cloud registration.
+
+**Upstream contributions:**
+- **[ONNX Runtime](https://github.com/microsoft/onnxruntime)** (Microsoft): [added GRU operator support](https://github.com/microsoft/onnxruntime/pull/29840) to the WebGPU backend
 
 ## 🛠️ Developer Tools
 
@@ -82,6 +93,10 @@ I study Computer Engineering and Computer Science at USC, and I work from the ci
 🔀 **[SwapAI](https://github.com/wuisabel-gif/SwapAI)**. One shell-first CLI for Ollama, llama.cpp, and vLLM behind a single OpenAI-compatible API. Plain POSIX shell, tested in CI across sh, bash, and dash.
 
 🎵 **[Cadence](https://github.com/wuisabel-gif/Cadence)**. AI writing has a tell. Cadence catches it, shows you exactly why a draft reads as robotic, and rewrites it in a voice you choose. Zero dependencies, and it runs in Claude Code, Codex, Gemini, Grok, DeepSeek, the browser, and the command line. Try the [score page](https://wuisabel-gif.github.io/Cadence/check.html) with no install.
+
+**Upstream contributions:**
+- **[rho](https://github.com/matthewyjiang/rho)** (16 PRs) and **[CodeWhale](https://github.com/Hmbown/CodeWhale)** (14 PRs): regular contributor to these open-source Rust agent harnesses
+- **[Jan](https://github.com/janhq/jan)** and **[LocalAI](https://github.com/mudler/LocalAI)**: merged security fixes
 
 ## 🎮 Games
 
@@ -101,17 +116,8 @@ I'm passionate about games, and most of mine run in the browser. The 3D ones can
 
 🛡️ **[NPC-FSM](https://github.com/wuisabel-gif/npc-fsm)**. An engine-independent NPC behavior library in Squirrel: guards patrol, chase, attack, search, and radio each other for backup. [Project site](https://wuisabel-gif.github.io/npc-fsm/)
 
-## 🔧 Upstream
-
-I contribute to the tools I use.
-- **[ONNX Runtime](https://github.com/microsoft/onnxruntime)** (Microsoft): [added GRU operator support](https://github.com/microsoft/onnxruntime/pull/29840) to the WebGPU backend
-- **[Mbed CE](https://github.com/mbed-ce/mbed-os)**: bug fixes, hardware support, and security-library upgrades
-- **[RocketPy](https://github.com/RocketPy-Team/RocketPy)**: fixed a [delayed-thrust rail takeoff bug](https://github.com/RocketPy-Team/RocketPy/pull/1085) and [hardened the VTK animation tests](https://github.com/RocketPy-Team/RocketPy/pull/1084)
-- **[Rerun](https://github.com/rerun-io/rerun/pull/12858)**: clearer errors for glTF/GLB models that need unsupported compression extensions
+**Upstream contributions:**
 - **[Proton-GE](https://github.com/GloriousEggroll/proton-ge-custom/pull/674)**: fixed a crash in Star Citizen's message-box hook so the game runs on Linux
-- **[Modly](https://github.com/lightningpixel/modly/pull/195)**: added a headless deployment guide for the NVIDIA Jetson AGX Orin
-- **[rho](https://github.com/matthewyjiang/rho)** (16 PRs) and **[CodeWhale](https://github.com/Hmbown/CodeWhale)** (14 PRs): regular contributor to these open-source Rust agent harnesses
-- **[Jan](https://github.com/janhq/jan)** and **[LocalAI](https://github.com/mudler/LocalAI)**: merged security fixes
 
 ## 🔌 Teaching
 
