@@ -14,7 +14,7 @@ I study Computer Engineering and Computer Science at USC, and I work from the ci
 
 🎸 **[The Corrupted Chord](https://github.com/wuisabel-gif/corrupted-chord-guitar)**. An electric guitar with a PCB I designed that deletes exactly one note: an active twin-T notch filter at 196 Hz, drawn in KiCad, simulated in LTspice, and soldered and tuned by hand. [Project site](https://wuisabel-gif.github.io/corrupted-chord-guitar/)
 
-<p><img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/pcb-front.jpg" height="200" alt="The assembled notch-filter PCB"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/guitar-hero.jpg" height="200" alt="The finished guitar"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/playing.gif" height="200" alt="Playing the guitar"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/render-top.png" height="200" alt="3D render of the PCB"></p>
+<p><img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/pcb-front.jpg" height="223" alt="The assembled notch-filter PCB"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/guitar-hero.jpg" height="223" alt="The finished guitar"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/playing.gif" height="223" alt="Playing the guitar"> <img src="https://wuisabel-gif.github.io/corrupted-chord-guitar/assets/render-top.png" height="223" alt="3D render of the PCB"></p>
 
 🔬 **[Transistor Lab](https://github.com/wuisabel-gif/transistor_lab)**. An ESP32 bench station that identifies any TO-92 transistor: type, pinout, gain, and leakage, with five bench modes including a curve tracer.
 
@@ -52,7 +52,7 @@ I study Computer Engineering and Computer Science at USC, and I work from the ci
 - **[FlashICP](https://github.com/wuisabel-gif/FlashICP)**: CUDA-accelerated point-cloud registration in C++17, heading toward LiDAR odometry on Jetson hardware
 - **[ThrusterHelper.jl](https://github.com/wuisabel-gif/ThrusterHelper.jl)**: Julia toolkit for thruster allocation and stress-testing a vehicle's design before it touches water
 
-<p><img src="assets/barracuda-cad.jpg" height="150" alt="CAD model of the Barracuda AUV"> <img src="assets/barracuda-sim.jpg" height="150" alt="Barracuda in simulation next to the point cloud its estimator sees"> <img src="assets/barracuda-pool.webp" height="150" alt="Barracuda in the pool"></p>
+<p><img src="assets/barracuda-cad.jpg" height="156" alt="CAD model of the Barracuda AUV"> <img src="assets/barracuda-sim.jpg" height="156" alt="Barracuda in simulation next to the point cloud its estimator sees"> <img src="assets/barracuda-pool.webp" height="156" alt="Barracuda in the pool"></p>
 
 🔬 **Research.** [**CURVE**](https://viterbiundergrad.usc.edu/research/curve/) researcher in RoboLAND at USC, working on how legged robots can feel the ground they walk on.
 
@@ -67,7 +67,7 @@ I study Computer Engineering and Computer Science at USC, and I work from the ci
 - **New Hamsterdam health design**: sensor health detection, so a bad sensor is flagged before it is trusted
 - **Rangefinder**: firmware for the radio-frequency ranging unit
 
-<p><img src="assets/rpl-daq-box.png" height="200" alt="DAQ electronics wired up inside an enclosure"> <img src="assets/rpl-handheld.png" height="200" alt="Handheld unit with an LCD and buttons"> <img src="assets/rpl-daybreak.webp" height="200" alt="The Daybreak rocket standing in front of a horse statue on campus"><br><sub>Daybreak photo: Leo Li</sub></p>
+<p><img src="assets/rpl-daq-box.png" height="209" alt="DAQ electronics wired up inside an enclosure"> <img src="assets/rpl-handheld.png" height="209" alt="Handheld unit with an LCD and buttons"> <img src="assets/rpl-daybreak.webp" height="209" alt="The Daybreak rocket standing in front of a horse statue on campus"><br><sub>Daybreak photo: Leo Li</sub></p>
 
 📡 **[WireDAQ](https://github.com/wuisabel-gif/WireDAQ)**. You shouldn't need the hardware to start. WireDAQ simulates a data-acquisition system end to end so the software and firmware grow against one shared packet contract instead of colliding at bring-up. Python core, C/C++ firmware codec, experimental Rust backend with Lua scenarios, plus **[WireDAQ Health](https://github.com/wuisabel-gif/Wiredaq-health)**, a small Nim CLI for checking live or captured telemetry. [Live demo](https://wuisabel-gif.github.io/WireDAQ/) · `pip install wiredaq`
 
