@@ -5,10 +5,10 @@ I study Computer Engineering and Computer Science at USC. I co-lead software for
 [Portfolio](https://wuisabel-gif.github.io/) · [Project index](PROJECTS.md) · [Writing](WRITING.md) · [Convictions](CONVICTIONS.md)
 
 <p align="center">
-  <a href="#usc-auv"><img src="https://uscfrl.com/blog-jun-23-wet-test.gif" width="55%" alt="USC’s Barracuda underwater vehicle during a pool test"></a>
+  <a href="#usc-auv"><img src="assets/barracuda-cad.jpg" width="39%" alt="CAD model of USC’s Barracuda underwater vehicle"></a>
   <a href="#rocket-propulsion-lab"><img src="assets/rpl-daybreak.webp" width="15%" alt="USC RPL’s Daybreak rocket beside a horse statue on campus"></a>
   <br>
-  <sub>Barracuda GIF by me · Daybreak photo by Leo Li</sub>
+  <sub>Barracuda CAD model · Daybreak photo by Leo Li</sub>
 </p>
 
 ## USC AUV
