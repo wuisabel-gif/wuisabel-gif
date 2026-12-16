@@ -50,7 +50,11 @@ As a learning assistant for [USC’s smart devices class](https://makingsmartdev
   <sub>Soldering the board · Bench testing · Final wiring</sub>
 </p>
 
-**EE 354L** · A three-lane rhythm game in Verilog on a Nexys A7 FPGA. One sequencer keeps the audio and falling notes on the VGA display in sync.
+**EE 354L** · A [three-lane rhythm game](https://wuisabel-gif.github.io/beatlane/) in Verilog on a Nexys A7 FPGA. One sequencer keeps the audio and falling notes on the VGA display in sync.
+
+<p align="center">
+  <a href="https://wuisabel-gif.github.io/beatlane/"><img src="assets/beat-lanes.gif" width="460" alt="EE 354L gameplay on a VGA monitor with notes falling toward three targets"></a>
+</p>
 
 ## Music and cello
 

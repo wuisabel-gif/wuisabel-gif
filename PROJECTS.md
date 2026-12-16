@@ -41,7 +41,7 @@ As a learning assistant for [USC’s smart devices class](https://makingsmartdev
 I design boards in KiCad, simulate circuits in LTspice, and debug them with an oscilloscope. I do my own surface-mount soldering.
 
 - **EE 202L** · I designed a [196 Hz notch filter](https://github.com/wuisabel-gif/corrupted-chord-guitar) for an electric guitar to suppress the open G string’s fundamental frequency. [Soldering](assets/pcb-soldering.jpg) · [Bench test](assets/pcb-bench.jpg) · [Wired PCB](assets/pcb-wired.jpg)
-- **EE 354L** · A three-lane rhythm game in Verilog on a Nexys A7 FPGA. One sequencer keeps the audio and falling notes on the VGA display in sync.
+- **EE 354L** · A [three-lane rhythm game](https://wuisabel-gif.github.io/beatlane/) in Verilog on a Nexys A7 FPGA. One sequencer keeps the audio and falling notes on the VGA display in sync. [Watch the demo](assets/beat-lanes.gif)
 - [Transistor Lab](https://github.com/wuisabel-gif/transistor_lab) identifies TO-92 transistors and measures gain and leakage on an ESP32 bench station.
 - [SoundHunter](https://github.com/wuisabel-gif/SoundHunter) points toward a beeping phone, alarm, or tracker.
 - [PixelLink](https://github.com/wuisabel-gif/PixelLink) sends telemetry between two ESP32 boards over CC1101 radios and displays it in Python.
